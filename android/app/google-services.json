@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "614245098320",
+    "project_id": "nexus-50828",
+    "storage_bucket": "nexus-50828.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614245098320:android:ea5a7a9f9fb22078eb0255",
+        "android_client_info": {
+          "package_name": "com.shubham.nexus_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBioy1ZYjZPAqEI1bSjeJ7tZ9uUS05tYes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614245098320:android:6717e130e998f388eb0255",
+        "android_client_info": {
+          "package_name": "com.shubham.nexus_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBioy1ZYjZPAqEI1bSjeJ7tZ9uUS05tYes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
